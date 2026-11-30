@@ -1,4 +1,3 @@
-cat << 'EOF' > README.md
 # Gimbal Black Box — Data Logger Design
 
 Architecture document and C reference model for a ruggedized 24-hour gimbal black-box data logger based on an **STM32H743** microcontroller and soldered **pSLC eMMC** storage.
